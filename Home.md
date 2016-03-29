@@ -1,4 +1,4 @@
-# Guidelines & Documentations for OdenTools
-このWikiではOdenToolsで全般的に利用すべきガイドラインおよびドキュメントを公開しています。
+# Guidelines & Documentations
+このWikiでは、OdenToolsで全般的に利用すべきガイドラインおよびドキュメントを公開しています。
 
-*[コーディングスタイル](CodingStyle)
+* [コーディングスタイル](CodingStyle)
